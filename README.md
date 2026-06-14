@@ -1,75 +1,168 @@
-<<<<<<< HEAD
-# Getting Started with Create React App
+<div align="center">
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# 💰 Expense Tracker
 
-## Available Scripts
+### A modern, real-time expense tracking app built with React.js
 
-In the project directory, you can run:
+[![React](https://img.shields.io/badge/React-18.x-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://reactjs.org/)
+[![JavaScript](https://img.shields.io/badge/JavaScript-ES6+-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
+[![CSS3](https://img.shields.io/badge/CSS3-Custom_Properties-1572B6?style=for-the-badge&logo=css3&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/CSS)
+[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
-### `npm start`
+[🔴 Live Demo](https://ashwinkasera05.github.io/expense-tracker) &nbsp;·&nbsp; [📁 Repository](https://github.com/ashwinkasera05/expense-tracker) &nbsp;·&nbsp; [🐛 Report Bug](https://github.com/ashwinkasera05/expense-tracker/issues)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+</div>
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 📸 Preview
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+> Dark-themed, responsive UI with real-time balance updates
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## ✨ Features
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- 💵 **Add Income & Expenses** — with description, amount, and category
+- ⚡ **Real-time Balance** — instantly updates on every transaction
+- 🎨 **Color-coded UI** — green for income, red for expense
+- 🗂️ **Smart Categories** — 8+ categories including Food, Rent, Transport, Bills, Health, Entertainment
+- 🗑️ **Delete Transactions** — remove any entry instantly
+- 💾 **Data Persistence** — localStorage keeps your data safe on page refresh
+- 📱 **Fully Responsive** — works perfectly on mobile, tablet, and desktop
+- 🌙 **Dark Theme** — easy on the eyes, built with CSS custom properties
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## 🛠️ Tech Stack
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+| Technology | Usage |
+|------------|-------|
+| **React.js 18** | UI framework, component architecture |
+| **JavaScript ES6+** | Logic, state, localStorage integration |
+| **CSS3** | Custom properties, responsive layout, dark theme |
+| **React Hooks** | useState, useEffect for state management |
+| **localStorage API** | Client-side data persistence |
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## 📁 Project Structure
+expense-tracker/
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+└── src/
 
-## Learn More
+├── App.js                    # Root component, state management
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+├── App.css                   # Global styles, CSS variables
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+└── components/
 
-### Code Splitting
+├── Balance.js            # Total balance display
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+├── Summary.js            # Income vs expense summary cards
 
-### Analyzing the Bundle Size
+├── TransactionForm.js    # Add transaction form
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+└── TransactionList.js    # Transaction history list
 
-### Making a Progressive Web App
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+## ⚙️ Installation & Setup
 
-### Advanced Configuration
+```bash
+# Step 1 — Clone the repository
+git clone https://github.com/ashwinkasera05/expense-tracker.git
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+# Step 2 — Navigate to project folder
+cd expense-tracker
 
-### Deployment
+# Step 3 — Install dependencies
+npm install
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+# Step 4 — Start development server
+npm start
+```
 
-### `npm run build` fails to minify
+App will run at **http://localhost:3000**
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
-=======
-# expense-tracker
-A React.js Expense Tracker app to manage income &amp; expenses with real-time balance, categories, and localStorage persistence.
->>>>>>> 6338178778046e5046eedb1d941c09aacf85d821
+---
+
+## 🚀 How to Use
+
+**1. Add Income**
+- Click the **Income** button
+- Enter description, amount, and select category
+- Click **Add Income** — balance updates instantly ✅
+
+**2. Add Expense**
+- Click the **Expense** button
+- Enter description, amount, and select category
+- Click **Add Expense** — deducted from balance instantly ✅
+
+**3. Delete Transaction**
+- Click the **✕** button on any transaction to remove it ✅
+
+> 💡 All data is saved in localStorage — refreshing the page won't erase your data!
+
+---
+
+## 🧠 Key Concepts Used
+
+```javascript
+// Real-time balance calculation
+const income = transactions
+  .filter((t) => t.type === 'income')
+  .reduce((sum, t) => sum + t.amount, 0);
+
+const expense = transactions
+  .filter((t) => t.type === 'expense')
+  .reduce((sum, t) => sum + t.amount, 0);
+
+const balance = income - expense;
+
+// localStorage persistence
+useEffect(() => {
+  localStorage.setItem('transactions', JSON.stringify(transactions));
+}, [transactions]);
+```
+
+---
+
+## 📦 Components Overview
+
+| Component | Responsibility |
+|-----------|---------------|
+| `App.js` | Global state, income/expense/balance calculation |
+| `Balance.js` | Displays total balance with color (green/red) |
+| `Summary.js` | Side-by-side income and expense summary |
+| `TransactionForm.js` | Form with type toggle, validation, categories |
+| `TransactionList.js` | Renders all transactions with delete option |
+
+---
+
+## 🔮 Future Improvements
+
+- [ ] Monthly filter — view transactions by month
+- [ ] Charts — pie/bar chart for spending breakdown
+- [ ] Export to CSV — download transaction history
+- [ ] Budget limit — set spending alerts per category
+- [ ] Multiple currencies support
+
+---
+
+## 👨‍💻 Author
+
+**Ashwin Kasera**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/yourprofile)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ashwinkasera05)
+
+---
+
+<div align="center">
+
+⭐ **If you found this project helpful, please give it a star!** ⭐
+
+Made with ❤️ by Ashwin Kasera
+
+</div>
